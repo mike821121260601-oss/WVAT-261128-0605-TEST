@@ -1,0 +1,21 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- dark bg -->
+    <path android:fillColor="#0A0A0F" android:pathData="M0,0 H108 V108 H0 Z" />
+    <!-- red moon glow -->
+    <path android:fillColor="#7F1D1D" android:pathData="M54,14 a40,40 0 1,0 0.1,0 Z" />
+    <path android:fillColor="#111118" android:pathData="M54,20 a34,34 0 1,0 0.1,0 Z" />
+    <!-- headphones band -->
+    <path android:fillColor="#00000000" android:strokeColor="#EF4444" android:strokeWidth="5" android:strokeLineCap="round" android:pathData="M28,58 A26,26 0 0,1 80,58" />
+    <!-- ear cups -->
+    <path android:fillColor="#EF4444" android:pathData="M22,56 h12 v20 h-12 a6,6 0 0,1 -6,-6 v-8 a6,6 0 0,1 6,-6 Z" />
+    <path android:fillColor="#EF4444" android:pathData="M86,56 h-12 v20 h12 a6,6 0 0,0 6,-6 v-8 a6,6 0 0,0 -6,-6 Z" />
+    <!-- equalizer bars -->
+    <path android:fillColor="#FFFFFF" android:pathData="M46,58 h5 v14 h-5 Z" />
+    <path android:fillColor="#FCA5A5" android:pathData="M55,52 h5 v20 h-5 Z" />
+    <path android:fillColor="#FFFFFF" android:pathData="M64,60 h5 v12 h-5 Z" />
+</vector>
